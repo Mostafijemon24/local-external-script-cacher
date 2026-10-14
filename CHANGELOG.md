@@ -32,3 +32,12 @@ All notable changes to this project are documented here. This project adheres to
 - Private/reserved/loopback/link-local and cloud-metadata IP blocking.
 - Capability + nonce enforcement on all privileged AJAX and form actions.
 - Sanitized logging (no secrets, headers, cookies or response bodies).
+
+### Fixed
+- `Remote_Downloader::resolve_redirect()` now collapses `.`/`..` path segments
+  in relative redirects, matching the CSS parser's resolution behavior.
+
+### Tests
+- Expanded the standalone harness to 56 assertions covering storage traversal
+  guards, downloader MIME/redirect logic, script concern detection, font
+  extension mapping, CSS rebuild escaping and log redaction.
