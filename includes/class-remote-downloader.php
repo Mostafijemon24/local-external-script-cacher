@@ -227,10 +227,32 @@ final class Remote_Downloader {
 		$origin = $parts['scheme'] . '://' . $parts['host'] . ( isset( $parts['port'] ) ? ':' . $parts['port'] : '' );
 
 		if ( 0 === strpos( $location, '/' ) ) {
-			return $origin . $location;
+			return $origin . $this->normalize_path( $location );
 		}
-		$path = isset( $parts['path'] ) ? preg_replace( '#/[^/]*$#', '/', $parts['path'] ) : '/';
-		return $origin . $path . $location;
+		$dir = isset( $parts['path'] ) ? preg_replace( '#/[^/]*$#', '/', $parts['path'] ) : '/';
+		return $origin . $this->normalize_path( $dir . $location );
+	}
+
+	/**
+	 * Collapse "." and ".." segments in a URL path.
+	 *
+	 * @param string $path Path beginning with "/".
+	 * @return string
+	 */
+	private function normalize_path( $path ) {
+		$segments = explode( '/', '/' . ltrim( $path, '/' ) );
+		$out      = array();
+		foreach ( $segments as $segment ) {
+			if ( '.' === $segment || '' === $segment ) {
+				continue;
+			}
+			if ( '..' === $segment ) {
+				array_pop( $out );
+				continue;
+			}
+			$out[] = $segment;
+		}
+		return '/' . implode( '/', $out );
 	}
 
 	/**

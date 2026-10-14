@@ -70,8 +70,13 @@ Statuses: **Implemented & verified** (automated/standalone evidence),
 | SSRF IP classifier | Implemented & verified | `tests/standalone/run.php` (16 IP cases pass) |
 | Host / URL normalization & dedup | Implemented & verified | standalone tests |
 | CSS `@font-face`/`@import`/relative-URL parsing | Implemented & verified | standalone tests |
+| Storage path-traversal guard | Implemented & verified | standalone tests (traversal, null byte, inside-dir) |
+| Downloader MIME matching & redirect normalization | Implemented & verified | standalone tests |
+| Script concern detection | Implemented & verified | standalone tests |
+| Font extension mapping & CSS rebuild escaping | Implemented & verified | standalone tests |
+| Activity-log secret redaction | Implemented & verified | standalone tests |
 | Settings validation & exclusion rules | Implemented, not fully verified | PHPUnit `test-settings.php` (needs WP env) |
-| Storage traversal guard & atomic writes | Implemented, not fully verified | PHPUnit `test-asset-storage.php` |
+| Storage atomic writes & dedup | Implemented, not fully verified | PHPUnit `test-asset-storage.php` |
 | Authorization/nonce on AJAX | Implemented, not fully verified | PHPUnit `test-authorization.php` |
 | Scanner (own-site HTML) | Implemented, not fully verified | needs WP runtime |
 | Google Fonts localize/preview/rollback | Implemented, not fully verified | needs WP runtime + network |
@@ -85,8 +90,10 @@ Statuses: **Implemented & verified** (automated/standalone evidence),
 
 - All PHP files pass `php -l` (PHP 8.5).
 - `admin/js/admin.js` passes `node --check`.
-- `php tests/standalone/run.php` → **32 passed, 0 failed** (SSRF, normalization,
-  CSS parsing).
+- `php tests/standalone/run.php` → **56 passed, 0 failed** (SSRF IP classifier,
+  host/URL normalization & dedup, CSS parsing, storage traversal guard,
+  downloader MIME matching & redirect normalization, script concern detection,
+  font extension mapping, CSS rebuild escaping, log redaction).
 
 ## 7. Not runnable in this environment
 
