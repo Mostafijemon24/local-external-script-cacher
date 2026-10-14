@@ -44,7 +44,8 @@ installation, serve local copies, and keep a reversible audit trail.
 
 ```bash
 # From the plugins directory
-git clone <repo> wp-content/plugins/local-external-script-cacher
+git clone https://github.com/Mostafijemon24/local-external-script-cacher.git \
+  wp-content/plugins/local-external-script-cacher
 ```
 
 Activate **Local External Script Cacher** from the Plugins screen, then open

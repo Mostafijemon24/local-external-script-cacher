@@ -1,13 +1,13 @@
 <?php
 /**
  * Plugin Name:       Local External Script Cacher
- * Plugin URI:        https://github.com/mostafijemon/local-external-script-cacher
+ * Plugin URI:        https://github.com/Mostafijemon24/local-external-script-cacher
  * Description:       GDPR-friendly font & script localizer. Discover external fonts and selected static assets, safely localize supported resources, serve local copies, and keep a reversible audit trail. Reduces third-party requests as a technical privacy-risk measure; it does not provide a legal compliance guarantee.
  * Version:           0.1.0
  * Requires at least: 6.2
  * Requires PHP:      7.4
  * Author:            Mostafijemon
- * Author URI:        https://github.com/mostafijemon
+ * Author URI:        https://github.com/Mostafijemon24
  * License:           GPL-2.0-or-later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:       local-external-script-cacher

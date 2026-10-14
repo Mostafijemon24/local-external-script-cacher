@@ -3,7 +3,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Local External Script Cacher 0.1.0\n"
-"Report-Msgid-Bugs-To: https://github.com/mostafijemon/local-external-script-cacher/issues\n"
+"Report-Msgid-Bugs-To: https://github.com/Mostafijemon24/local-external-script-cacher/issues\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
