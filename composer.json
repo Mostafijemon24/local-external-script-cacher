@@ -1,5 +1,5 @@
 {
-	"name": "mostafijemon/local-external-script-cacher",
+	"name": "mostafijemon24/local-external-script-cacher",
 	"description": "GDPR-friendly font & script localizer for WordPress. Discover external assets, safely localize supported resources, and serve local copies with a reversible audit trail.",
 	"type": "wordpress-plugin",
 	"license": "GPL-2.0-or-later",
