@@ -88,6 +88,9 @@ final class Reference_Rewriter {
 	/**
 	 * Rebuild the mapping option from localized assets.
 	 *
+	 * The option is self-sufficient (keyed by normalized URL, storing both the
+	 * original and local URL) so the front-end never needs a database query.
+	 *
 	 * @return void
 	 */
 	public function rebuild_mappings() {
@@ -96,7 +99,10 @@ final class Reference_Rewriter {
 			if ( empty( $asset->local_url ) ) {
 				continue;
 			}
-			$map[ Asset_Repository::normalize_url( $asset->original_url ) ] = $asset->local_url;
+			$map[ Asset_Repository::normalize_url( $asset->original_url ) ] = array(
+				'o' => $asset->original_url,
+				'l' => $asset->local_url,
+			);
 		}
 		$this->map = $map;
 		update_option( self::MAP_OPTION, $map, true );
@@ -111,7 +117,7 @@ final class Reference_Rewriter {
 	public function filter_src( $src ) {
 		$normalized = Asset_Repository::normalize_url( $src );
 		$map        = $this->mappings();
-		return isset( $map[ $normalized ] ) ? $map[ $normalized ] : $src;
+		return isset( $map[ $normalized ]['l'] ) ? $map[ $normalized ]['l'] : $src;
 	}
 
 	/**
@@ -143,12 +149,12 @@ final class Reference_Rewriter {
 
 		$search  = array();
 		$replace = array();
-		foreach ( $this->plugin->repository()->localized_assets() as $asset ) {
-			if ( empty( $asset->local_url ) ) {
+		foreach ( $map as $entry ) {
+			if ( empty( $entry['o'] ) || empty( $entry['l'] ) ) {
 				continue;
 			}
-			$orig  = $asset->original_url;
-			$local = $asset->local_url;
+			$orig  = $entry['o'];
+			$local = $entry['l'];
 
 			// Raw form.
 			$search[]  = $orig;
