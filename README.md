@@ -1,6 +1,32 @@
-# Local External Script Cacher
+<p align="center">
+  <img src=".github/assets/banner.svg" alt="Local External Script Cacher — GDPR-friendly font and script localizer for WordPress." width="100%">
+</p>
 
-**GDPR-friendly font & script localizer for WordPress.**
+<h1 align="center">Local External Script Cacher</h1>
+
+<p align="center">
+  <b>GDPR-friendly font and script localizer for WordPress.</b>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Mostafijemon24/local-external-script-cacher/actions/workflows/tests.yml"><img src="https://github.com/Mostafijemon24/local-external-script-cacher/actions/workflows/tests.yml/badge.svg" alt="Tests"></a>
+  <img src="https://img.shields.io/badge/version-0.1.0-0B63F6" alt="Version 0.1.0">
+  <img src="https://img.shields.io/badge/WordPress-6.2%2B-21759B?logo=wordpress&logoColor=white" alt="Requires WordPress 6.2 or newer">
+  <img src="https://img.shields.io/badge/tested%20up%20to-6.6-21759B" alt="Tested up to 6.6">
+  <img src="https://img.shields.io/badge/PHP-7.4%2B-777BB4?logo=php&logoColor=white" alt="Requires PHP 7.4 or newer">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-GPL--2.0--or--later-green" alt="GPL-2.0-or-later"></a>
+</p>
+
+<p align="center">
+  <a href="#features">Features</a> ·
+  <a href="#requirements">Requirements</a> ·
+  <a href="#installation">Installation</a> ·
+  <a href="#quick-start">Quick start</a> ·
+  <a href="#security">Security</a> ·
+  <a href="#development--testing">Development</a>
+</p>
+
+---
 
 Discover external fonts and selected static assets loaded from third-party
 origins, safely localize supported resources into your own WordPress
@@ -101,3 +127,20 @@ composer lint
 ## License
 
 GPL-2.0-or-later. See [`LICENSE`](LICENSE).
+
+---
+
+<div align="center">
+
+### Author
+
+**Md Mostafijur Rahman (Mostafij Emon)**<br>
+Lead Website Designer &amp; full-stack developer · Dhaka, Bangladesh
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-mostafijemon.com-0D152C?style=flat-square)](https://mostafijemon.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Mostafijemon24-181717?style=flat-square&logo=github)](https://github.com/Mostafijemon24)
+[![Email](https://img.shields.io/badge/Email-hello%40mostafijemon.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:hello@mostafijemon.com)
+
+If this project is useful to you, please give it a ⭐. It helps other people find it.
+
+</div>
