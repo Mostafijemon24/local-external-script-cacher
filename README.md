@@ -1,5 +1,5 @@
 <p align="center">
-  <img src=".github/assets/banner.svg" alt="Local External Script Cacher — GDPR-friendly font and script localizer for WordPress." width="100%">
+  <img src=".github/assets/banner.jpg" alt="Local External Script Cacher — GDPR-friendly font and script localizer for WordPress." width="100%">
 </p>
 
 <h1 align="center">Local External Script Cacher</h1>
